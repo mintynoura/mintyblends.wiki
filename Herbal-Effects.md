@@ -2,13 +2,13 @@
 - `mintyblends:extinguish`: Extinguishes the user if they are on fire.
 - `mintyblends:heal`: Heals 2 health points (1 heart).
 - `mintyblends:feed`: Restores a player's hunger bar by 2 nutrition and 0.8 saturation.
-- `mintyblends:convert_negative_to_positive`: Converts harmful effects to their helpful counterparts. See below for the conversions
-- `mintyblends:convert_positive_to_negative`: Converts helpful effects to their harmful counterparts. See below as well
+- `mintyblends:convert_negative_to_positive`: Converts harmful potion effects to their helpful counterparts. See below for the conversions
+- `mintyblends:convert_positive_to_negative`: Converts helpful potion effects to their harmful counterparts. See below as well
 - `mintyblends:clear_negative`: Clears any harmful effect on the user.
 - `mintyblends:clear_positive`: Clears any helpful effect on the user.
 - `mintyblends:lower_sniffer_cooldown`: An item with the `mintyblends:herb` [component](https://github.com/mintynoura/mintyblends/wiki/Components#herb) and this Herbal Effect can be used on a Sniffer to lower their digging cooldown by half.
 
-# Effect conversions
+# Potion effect conversions
 Regeneration <-> Poison
 
 Speed <-> Slowness
