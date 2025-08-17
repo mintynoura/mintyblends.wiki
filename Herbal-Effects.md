@@ -15,7 +15,7 @@ Speed <-> Slowness
 
 Strength <-> Weakness
 
-Resistance <-> Rending
+Resistance <-> [Rending](https://github.com/mintynoura/mintyblends/wiki/Status-Effects#rending)
 
 Haste <-> Mining Fatigue
 
