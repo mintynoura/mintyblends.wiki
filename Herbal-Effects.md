@@ -8,7 +8,7 @@
 - `mintyblends:clear_positive`: Clears any helpful effect on the user.
 - `mintyblends:lower_sniffer_cooldown`: An item with the `mintyblends:herb` [component](https://github.com/mintynoura/mintyblends/wiki/Components#herb) and this Herbal Effect can be used on a Sniffer to lower their digging cooldown by half. A Censer with this effect will also apply it to any Sniffers in range.
 
-# Potion effect conversions
+# Potion Effect Conversions
 Regeneration <-> Poison
 
 Speed <-> Slowness
