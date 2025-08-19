@@ -15,7 +15,7 @@
 - `mintyblends:produces_pink_hortensia`: Biomes in this tag will produce Pink Hortensia when a crop is fully grown.
 - `mintyblends:produces_blue_hortensia`: Biomes in this tag will produce Blue Hortensia when a crop is fully grown.
 
-World Generation Tags:
+## World Generation Tags:
 - `mintyblends:has_mint`: Biomes in this tag will generate Mint patches.
 - `mintyblends:has_catnip`: Biomes in this tag will generate Catnip patches.
 - `mintyblends:has_medicinal_herb`: Biomes in this tag will generate Medicinal Herb patches.
