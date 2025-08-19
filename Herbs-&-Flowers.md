@@ -88,6 +88,6 @@ Found in Crimson Forests. Cureflowers can be eaten to cure the Wither effect. Th
 <img width="768" height="432" alt="A patch of Cureflowers" src="https://github.com/user-attachments/assets/ba736608-6870-4a7a-b0c0-47b48459af3f" />
 
 ### Rendflower
-Not found naturally. Rendflowers can be grown by using Bone Meal on a Cureflower next to Warped Nylium. They can be brewed to make [Rending](https://github.com/mintynoura/mintyblends/wiki/Status-Effects#rending) tea.
+Not found naturally. Rendflowers can be grown by using Bone Meal on a Cureflower next to Warped Nylium. They can be brewed into [Rending](https://github.com/mintynoura/mintyblends/wiki/Status-Effects#rending) tea.
 
 <img width="768" height="432" alt="Rendflowers growing next to Cureflowers" src="https://github.com/user-attachments/assets/e6f8f7b9-2b59-48f8-834d-721048c9faf9" />
