@@ -73,7 +73,7 @@ Found in Badlands. Sagebrush Leaves can be eaten to cure Weakness and [Rending](
 # Flowers
 
 ### Silent Flower
-Found in single patches in Dark Forests. They can be used to craft White Dye, or brewed into [Stealth](https://github.com/mintynoura/mintyblends/wiki/Status-Effects#stealth) tea.
+Found in single patches in Dark Forests, with a slight glow. They can be used to craft White Dye, or brewed into [Stealth](https://github.com/mintynoura/mintyblends/wiki/Status-Effects#stealth) tea.
 
 <img width="768" height="432" alt="A single Silent Flower" src="https://github.com/user-attachments/assets/5123dd1f-d58f-4e78-abe9-7a301a01d7a4" />
 
@@ -83,7 +83,7 @@ Grown from a seed obtained from a Sniffer. Hortensia produce different flowers d
 <img width="768" height="432" alt="A growing Hortensia patch" src="https://github.com/user-attachments/assets/c7cf1b06-7841-43f0-829a-8e9917578dcb" />
 
 ### Cureflower
-Found in Crimson Forests. Cureflowers can be eaten to cure the Wither effect. They can also spread when using Bone Meal on one.
+Found in Crimson Forests. Cureflowers can be eaten to cure the Wither effect. They can also be spread using Bone Meal.
 
 <img width="768" height="432" alt="A patch of Cureflowers" src="https://github.com/user-attachments/assets/ba736608-6870-4a7a-b0c0-47b48459af3f" />
 
