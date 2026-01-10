@@ -10,6 +10,7 @@
 
 # Potion Effect Conversions
 Effect conversions can be added or removed using the config. Default effect conversions:
+
 Regeneration <-> Poison
 
 Speed <-> Slowness
